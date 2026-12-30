@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+    <h1>Student Management</h1>
+    <p>Add,View,Update,Delete student records</p>
+    <form id="studentForm">
+        <label for="name">Student Name:</label>
+        <input id="name" type ="text" required placeholder="Enter Student Name">
+        <label for="course">Course</label>
+        <input id="course" type="text" required placeholder="Enter Course">
+        <button type="submit" id="saveButton">Add Student</button>
+        <button type="button" id="cancelButton" hidden>Cancel Edit</button>
+
+    </form>
+    <p id ="message" role="status"></p>
+    <h2>Student Records</h2>
+    <button type="button" id="refreshButton">Refresh Records</button>
+    <ul id="studentList"></ul>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

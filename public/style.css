@@ -1,0 +1,78 @@
+*{
+    box-sizing:border-box;
+}
+body{
+    font-family:arial,sans-serif;
+    background-color:#f1f5f9;
+    margin:0;
+    padding:30px 15px;
+    color:#1e293b;
+}
+.container{
+    max-width:800px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+h1,h2{
+    color:#1d4ed8;}
+label{
+    display:block;
+    margin-bottom:6px;
+    margin-top:15px;
+    font-weight:bold;
+}
+input{
+    width:100%;
+    padding:11px;
+    border:1px solid #cbd5e1;
+    border-radius:6px;
+    font-size:15px;
+}
+button{
+    background:#2563eb;
+    color:white;
+    padding:10px 14px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    margin-top:12px;
+    margin-right:5px;
+}
+button:hover{
+    background:#1d4ed8;
+}
+#cancelButton{
+    background:#64748b;
+}
+#message{
+    min-height:20px;
+    font-weight:bold;
+}
+#studentList{
+    padding:0px;
+    list-style:none;
+}
+#studentList li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:10px;
+    padding:12px;
+    background:#f8fafc;
+    border:1px solid #e2e8f0;
+    border-radius:6px;
+}
+#studentList button{
+    margin-top:0px;
+}
+.delete-button{
+    background:#dc2626;
+}
+[hidden]{
+    display:none !important;
+}

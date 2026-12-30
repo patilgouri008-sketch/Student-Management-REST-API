@@ -1,0 +1,17 @@
+{
+    "name": "express-practical",
+    "version": "1.0.0",
+    "description": "Beginner Express.js project",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "express": "^5.3.0"
+    },
+    "devDependencies": {},
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs"
+}
